@@ -178,7 +178,7 @@ models:
     versions:
       - v: 1
         defined_in: fct_orders
-        deprecation_date: '2026-10-24'
+        deprecation_date: '2027-01-24'
       - v: 2
         defined_in: fct_orders_v2
         columns:
